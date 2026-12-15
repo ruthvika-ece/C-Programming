@@ -6,18 +6,18 @@ I am a first-year BTech student pursuing Electronics and Communication Engineeri
 
 This repository contains my C programming practice programs as I learn programming from the basics.
 
-## Topics Covered
+## Topics I Plan to Learn
 
-- Basic input and output
-- Variables and data types
+- Basic Input and Output
+- Variables and Data Types
 - Operators
-- Conditional statements
+- Conditional Statements
 - Loops
 - Arrays
 - Functions
 - Structures
 
-## Programs
+## Programs Uploaded
 
 1. Hello World
 
